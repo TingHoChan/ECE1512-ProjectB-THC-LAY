@@ -1,0 +1,77 @@
+{
+  "metrics": [
+    {
+      "method": "DNN",
+      "images": 256,
+      "actual_bpp": 1.2808151245117188,
+      "mean_psnr": 31.706545241177082,
+      "mean_ssim": 0.9117775249760598,
+      "estimated_bpp": 1.9421579539775848
+    },
+    {
+      "method": "JPEG Q1",
+      "images": 256,
+      "actual_bpp": 1.5012588500976562,
+      "mean_psnr": 21.11229746043682,
+      "mean_ssim": 0.5599094645585865,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q10",
+      "images": 256,
+      "actual_bpp": 1.7551345825195312,
+      "mean_psnr": 26.78854838758707,
+      "mean_ssim": 0.7650925067719072,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q20",
+      "images": 256,
+      "actual_bpp": 2.0388717651367188,
+      "mean_psnr": 29.476458825170994,
+      "mean_ssim": 0.8325522616505623,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q30",
+      "images": 256,
+      "actual_bpp": 2.2830886840820312,
+      "mean_psnr": 30.856754168868065,
+      "mean_ssim": 0.8640156348701566,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q50",
+      "images": 256,
+      "actual_bpp": 2.6785125732421875,
+      "mean_psnr": 32.46142565459013,
+      "mean_ssim": 0.8953662056010216,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q70",
+      "images": 256,
+      "actual_bpp": 3.1971054077148438,
+      "mean_psnr": 34.11563511937857,
+      "mean_ssim": 0.9191878593992442,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q90",
+      "images": 256,
+      "actual_bpp": 4.96832275390625,
+      "mean_psnr": 37.474899619817734,
+      "mean_ssim": 0.9562804321758449,
+      "estimated_bpp": null
+    }
+  ],
+  "used_codewords": 215,
+  "dnn_coding_modes": {
+    "zlib": 256,
+    "arithmetic-left": 0,
+    "arithmetic-up": 0
+  },
+  "codebook_size": 256,
+  "jpeg_subsampling": 0,
+  "rate_definition": "DNN: compressed latent payload bytes only; JPEG: complete JPEG file bytes; shared model excluded"
+}
